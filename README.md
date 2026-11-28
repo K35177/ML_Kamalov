@@ -1,6 +1,7 @@
 # Домашние работы по машинному обучению
 
 - [Классификация: ноутбук](task_classification/task_classification.ipynb) и [подробный разбор для защиты](task_classification/README.md).
+- Сокращение размерности — [ноутбук](task_dim_reduction/task_dim_reduction_practice.ipynb) и [подробный разбор](task_dim_reduction/README.md).
 - `task_tune/` — подбор гиперпараметров.
 - `task_crossentrophy_rl/` — метод кросс-энтропии.
 - `task_numpy/` — задания NumPy.
